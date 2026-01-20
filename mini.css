@@ -1,0 +1,737 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff8f0;
+}
+
+.header {
+  background-color: rgba(225, 225, 225, 0.95);
+  display: flex;
+  width: 1920px;
+  height: 96.31px;
+  align-items: center;
+  gap: 177.52px;
+  padding-left: 360px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header .food p {
+  color: rgba(231, 111, 81, 1);
+  width: 293.12px;
+  font-size: 33px;
+}
+
+.header .food p::before {
+  content: "🍲";
+}
+
+.header .menu {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.header .menu a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.header .button button {
+  width: 164.5px;
+  height: 49.59px;
+  border-radius: 50px;
+  color: rgba(255, 255, 255, 1);
+  background-color: rgba(231, 111, 81, 1);
+  border: none;
+}
+
+.total .intro {
+  position: relative;
+}
+
+.total .intro .img img {
+  width: 1920px;
+  height: 960px;
+}
+
+.total .intro .tittle {
+  width: 621.89px;
+  height: 277.34px;
+  position: absolute;
+  top: 341.33px;
+  left: 649.05px;
+  color: white;
+}
+
+.total .intro .tittle h1 {
+  width: 622.21px;
+  height: 85px;
+  font-size: 64px;
+  line-height: 102.4px;
+  font-family: Playfair Display;
+  font-style: bold;
+  position: absolute;
+  top: 8px;
+}
+
+.total .intro .tittle p {
+  width: 595.23px;
+  height: 63.85px;
+  font-size: 22.4px;
+  line-height: 35.84px;
+  font-weight: 400px;
+  font-style: 400px;
+  font-family: quicksand;
+  position: absolute;
+  top: 125.39px;
+  left: 13.53px;
+}
+
+.total .intro button {
+  background-color: rgba(231, 111, 81, 1);
+  color: rgba(255, 255, 255, 1);
+  width: 252.56px;
+  height: 63.27px;
+  border-radius: 50px;
+  border: none;
+  position: absolute;
+  top: 214.08px;
+  left: 184.65px;
+}
+
+.outstanding {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 100px;
+  position: relative;
+}
+
+.outstanding .column1 h2 {
+  color: rgba(231, 111, 81, 1);
+  width: 273.78px;
+  height: 76.8px;
+  position: absolute;
+  left: 463.27px;
+  font-size: 48px;
+  line-height: 76.8px;
+  font-style: bold;
+  font-weight: 700;
+  font-family: Playfair Display;
+}
+
+.food1 {
+  position: relative;
+}
+
+.outstanding {
+  width: 1200px;
+  height: 682.91px;
+  position: relative;
+  left: 360px;
+}
+
+.outstanding .column2 .name1 h3 {
+  width: 206.47px;
+  height: 34px;
+  position: absolute;
+  top: 248px;
+  left: 25px;
+  font-size: 25.6px;
+  font-family: Playfair Display;
+  font-style: bold;
+  line-height: 40.96px;
+}
+
+.outstanding .column2 .name1 .price {
+  width: 90.76px;
+  height: 30px;
+  position: absolute;
+  top: 299.94px;
+  left: 25px;
+  color: rgba(231, 111, 81, 1);
+  font-size: 24px;
+  line-height: 38.4px;
+  font-weight: 600;
+  font-family: Quicksand;
+  font-style: Semibold;
+}
+
+.outstanding .column2 .name1 .adver {
+  width: 262px;
+  height: 71.19px;
+  position: absolute;
+  top: 346.33px;
+  left: 25px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+  font-family: Quicksand;
+  font-style: regular;
+}
+
+.outstanding .column2 .food1 {
+  background-color: rgba(255, 255, 255, 1);
+  width: 320px;
+  height: 446.11px;
+  border-radius: 20px;
+}
+
+.outstanding .column2 {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.outstanding .column2 img {
+  width: 320px;
+  height: 220px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.outstanding .column2 .name2 h3 {
+  width: 140.58px;
+  height: 34px;
+  position: absolute;
+  top: 248px;
+  left: 25px;
+  font-weight: 700;
+  font-size: 25.6px;
+  font-family: Playfair Display;
+  font-style: bold;
+  line-height: 40.96px;
+}
+
+.outstanding .column2 .name2 .price {
+  width: 171.96px;
+  height: 30px;
+  position: absolute;
+  top: 299.94px;
+  left: 25px;
+  color: rgba(231, 111, 81, 1);
+  font-size: 24px;
+  line-height: 38.4px;
+  font-weight: 600;
+  font-family: Quicksand;
+  font-style: Semibold;
+}
+
+.outstanding .column2 .name2 .adver {
+  width: 264.98px;
+  height: 45.59px;
+  position: absolute;
+  top: 346.33px;
+  left: 25px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+  font-family: Quicksand;
+  font-style: regular;
+}
+
+.outstanding .column2 .name3 h3 {
+  width: 127.32px;
+  height: 34px;
+  position: absolute;
+  top: 248px;
+  left: 25px;
+  font-weight: 700;
+  font-size: 25.6px;
+  font-family: Playfair Display;
+  font-style: bold;
+  line-height: 40.96px;
+}
+
+.outstanding .column2 .name3 .price {
+  width: 90.28px;
+  height: 30px;
+  position: absolute;
+  top: 299.94px;
+  left: 25px;
+  color: rgba(231, 111, 81, 1);
+  font-size: 24px;
+  line-height: 38.4px;
+  font-weight: 600;
+  font-family: Quicksand;
+  font-style: Semibold;
+}
+
+.outstanding .column2 .name3 .adver {
+  width: 264.98px;
+  height: 45.59px;
+  position: absolute;
+  top: 346.33px;
+  left: 25px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+  font-family: Quicksand;
+  font-style: regular;
+}
+
+.list {
+  width: 1200px;
+  height: 501.22px;
+  position: relative;
+  left: 360px;
+  display: flex;
+  flex-direction: column;
+}
+
+.list h2 {
+  position: absolute;
+  left: 490.55px;
+  color: rgba(231, 111, 81, 1);
+  font-weight: 700;
+  font-style: bold;
+  font-size: 48px;
+  line-height: 76.8%;
+}
+
+.column3 {
+  display: flex;
+  flex-direction: row;
+}
+
+.column4 {
+  display: flex;
+  flex-direction: row;
+}
+
+.column5 {
+  display: flex;
+  flex-direction: row;
+}
+
+.list1 {
+  width: 280px;
+  height: 68.14px;
+  border-radius: 15px;
+  display: flex;
+  gap: 48.12px;
+  position: absolute;
+  top: 136.8px;
+  left: 150px;
+  background-color: white;
+}
+
+.list1 .eat1 {
+  width: 132.05px;
+  height: 22px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 28.16px;
+}
+
+.list1 .pri1 {
+  width: 60.21px;
+  height: 20px;
+  position: absolute;
+  top: 23.26px;
+  left: 200.17px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: rgba(231, 111, 81, 1);
+}
+
+.list2 {
+  width: 280px;
+  height: 68.14px;
+  border-radius: 15px;
+  display: flex;
+  gap: 48.12px;
+  position: absolute;
+  top: 136.8px;
+  left: 460px;
+  background-color: white;
+}
+
+.list2 .eat1 {
+  width: 140.33px;
+  height: 22px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 28.16px;
+}
+
+.list2 .pri1 {
+  width: 60.27px;
+  height: 20px;
+  position: absolute;
+  top: 23.26px;
+  left: 199.72px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: rgba(231, 111, 81, 1);
+}
+
+.list3 {
+  width: 280px;
+  height: 68.14px;
+  border-radius: 15px;
+  display: flex;
+  gap: 48.12px;
+  position: absolute;
+  top: 136.8px;
+  left: 770px;
+  background-color: white;
+}
+
+.list3 .eat1 {
+  width: 140.33px;
+  height: 22px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 28.16px;
+}
+
+.list3 .pri1 {
+  width: 60.27px;
+  height: 20px;
+  position: absolute;
+  top: 23.26px;
+  left: 199.72px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: rgba(231, 111, 81, 1);
+}
+
+.list4 {
+  width: 280px;
+  height: 68.14px;
+  border-radius: 15px;
+  display: flex;
+  gap: 48.12px;
+  position: absolute;
+  top: 234.94px;
+  left: 150px;
+  background-color: white;
+}
+
+.list4 .eat1 {
+  width: 132.05px;
+  height: 22px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 28.16px;
+}
+
+.list4 .pri1 {
+  width: 60.21px;
+  height: 20px;
+  position: absolute;
+  top: 23.26px;
+  left: 200.17px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: rgba(231, 111, 81, 1);
+}
+
+.list5 {
+  width: 280px;
+  height: 68.14px;
+  border-radius: 15px;
+  display: flex;
+  gap: 48.12px;
+  position: absolute;
+  top: 234.94px;
+  left: 460px;
+  background-color: white;
+}
+
+.list5 .eat1 {
+  width: 157.4px;
+  height: 22px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 28.16px;
+}
+
+.list5 .pri1 {
+  width: 61.62px;
+  height: 20px;
+  position: absolute;
+  top: 23.26px;
+  left: 198.77px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: rgba(231, 111, 81, 1);
+}
+
+.list6 {
+  width: 280px;
+  height: 68.14px;
+  border-radius: 15px;
+  display: flex;
+  gap: 48.12px;
+  position: absolute;
+  top: 234.94px;
+  left: 770px;
+  background-color: white;
+}
+
+.list6 .eat1 {
+  width: 55.03px;
+  height: 22px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 28.16px;
+}
+
+.list6 .pri1 {
+  width: 58.97px;
+  height: 20px;
+  position: absolute;
+  top: 23.26px;
+  left: 201.41px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: rgba(231, 111, 81, 1);
+}
+
+.list7 {
+    width: 280px;
+    height: 68.14px;
+    border-radius: 15px;
+    position:absolute;
+    top: 333.08px;
+    left: 305px;
+    background-color: rgba(255,255,255,1);
+}
+
+.list7 .eat1 {
+  width: 55.03px;
+  height: 22px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 28.16px;
+}
+
+.list7 .pri1 {
+  width: 58.97px;
+  height: 20px;
+  position: absolute;
+  top: 23.26px;
+  left: 201.41px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: rgba(231, 111, 81, 1);
+}
+
+
+.list8 {
+    width: 280px;
+    height: 68.14px;
+    border-radius: 15px;
+    position:absolute;
+    top: 333.08px;
+    left: 615px;
+    background-color: rgba(255,255,255,1);
+}
+
+.list8 .eat1 {
+  width: 117.97px;
+  height: 22px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 28.16px;
+}
+
+.list8 .pri1 {
+  width: 58.97px;
+  height: 20px;
+  position: absolute;
+  top: 23.26px;
+  left: 201.41px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: rgba(231, 111, 81, 1);
+}
+
+
+footer {
+    width:1920px;
+    height: 354.22px;
+    background-color: rgba(60,47,47,1);
+}
+
+
+.footerfather .borderfooter {
+    width: 1200px;
+    height: 234.22px;
+    position: relative;
+    top: 80px;
+    left: 360px;
+    display: flex;
+    color: white;
+    justify-content: center;
+    gap: 250px;
+
+}
+
+.first {
+  display: flex;
+  flex-direction: column;
+  gap: 30.39px;
+}
+
+.borderfooter .footerh31 h3 {
+   width: 205.15px;
+   height: 32px;
+   position:absolute;
+   top: 3px;
+   left: 40px;
+   color: rgba(231,111,81,1);
+   font-weight: 700;
+   font-size: 24px;
+   line-height: 38.4px;
+}
+
+
+.first .footertittle {
+   width: 290.65px;
+   height: 45.59px;
+   position:absolute;
+   top: 63.59px;
+   left: 40px;
+   font-weight: 400;
+   font-size: 16px;
+   line-height: 25.6px;
+}
+
+.second {
+  display: flex;
+  flex-direction: column;
+  gap: 30.39px;
+}
+
+.second .footerh32 h3 {
+  width: 124.5px;
+  height: 32px;
+  position:absolute;
+  top: 3px;
+  left: 517.13px;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 38.4px;
+  color: rgba(231,111,81,1);
+}
+
+.second .footertittle1 {
+  width: 193.32px;
+  height: 45.59px;
+  position:absolute;
+  top: 65.39px;
+  left: 517.13px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+}
+
+
+.third {
+  display: flex;
+  flex-direction: column;
+  gap: 30.39px;
+}
+
+.third .footerh33 h3 {
+  width: 81.23px;
+  height: 32px;
+  position:absolute;
+  top: 3px;
+  left: 896.92px;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 38.4px;
+  color: rgba(231,111,81,1);
+}
+
+.third .footertittle2 {
+  width: 273.29px;
+  height:271.19px;
+  position:absolute;
+  top: 65.39px;
+  left: 896.92px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+}
+
+.footerh31 h3::before {
+   content: "🍲";
+}
+
+
+
+.footertittle2 .icon1::before {
+  content: "📍";
+}
+.footertittle2 .icon2::before {
+  content: "️️☎️";
+}
+.footertittle2 .icon3::before {
+  content: "📱";
+}
+
+
+.copy {
+  width: 1120px;
+  height: 54.05px;
+  position:absolute;
+  top: 180.17px;
+  left: 40px;
+  color: rgba(255,255,255,1);
+  border-top: 1px solid rgba(85,85,85,1);
+}
+
+.copy .tittlecopy {
+  width: 249.67px;
+  height: 18px;
+  position:absolute;
+  top: 33px;
+  left: 435.36px;
+  font-weight: 400;
+  font-size: 14.4px;
+  line-height: 23.04px;
+}
